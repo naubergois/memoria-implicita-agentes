@@ -1,0 +1,10 @@
+metodo,grupo,n_consultas,n_historias_cluster,acerto,ic_lo,ic_hi
+com_chave,acao_T1_T2,256,16,0.875,0.6875,1.0
+com_chave,lunch_T2,64,16,1.0,1.0,1.0
+com_chave,retrospectiva_T0,256,16,1.0,1.0,1.0
+sem_chave,acao_T1_T2,256,16,0.875,0.6875,1.0
+sem_chave,lunch_T2,64,16,1.0,1.0,1.0
+sem_chave,retrospectiva_T0,256,16,0.2344,0.0938,0.4219
+recencia,acao_T1_T2,256,16,0.0,0.0,0.0
+recencia,lunch_T2,64,16,1.0,1.0,1.0
+recencia,retrospectiva_T0,256,16,0.0,0.0,0.0

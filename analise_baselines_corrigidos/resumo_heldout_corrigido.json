@@ -1,0 +1,78 @@
+{
+  "n_narrativas": 24,
+  "n_narrativas_mudanca_real": 10,
+  "n_comm_gt_nao_constante": 12,
+  "extracao_ext_wp_acerto": 0.5417,
+  "extracao_ic95": [
+    0.3333,
+    0.75
+  ],
+  "n_bootstrap": 10000,
+  "seed": 20261229,
+  "diferencas_pareadas_corrigidas": [
+    {
+      "contraste": "com_chave - sem_chave",
+      "tipo": "acao_d1",
+      "diff_pp": 0.0,
+      "ic_lo_pp": 0.0,
+      "ic_hi_pp": 0.0
+    },
+    {
+      "contraste": "com_chave - sem_chave",
+      "tipo": "acao_d2",
+      "diff_pp": 0.0,
+      "ic_lo_pp": 0.0,
+      "ic_hi_pp": 0.0
+    },
+    {
+      "contraste": "com_chave - sem_chave",
+      "tipo": "hist",
+      "diff_pp": 62.5,
+      "ic_lo_pp": 41.67,
+      "ic_hi_pp": 79.17
+    },
+    {
+      "contraste": "com_chave - recencia",
+      "tipo": "acao_d1",
+      "diff_pp": 0.0,
+      "ic_lo_pp": 0.0,
+      "ic_hi_pp": 0.0
+    },
+    {
+      "contraste": "com_chave - recencia",
+      "tipo": "acao_d2",
+      "diff_pp": 0.0,
+      "ic_lo_pp": 0.0,
+      "ic_hi_pp": 0.0
+    },
+    {
+      "contraste": "com_chave - recencia",
+      "tipo": "hist",
+      "diff_pp": 62.5,
+      "ic_lo_pp": 41.67,
+      "ic_hi_pp": 79.17
+    },
+    {
+      "contraste": "sem_chave - recencia",
+      "tipo": "acao_d1",
+      "diff_pp": 0.0,
+      "ic_lo_pp": 0.0,
+      "ic_hi_pp": 0.0
+    },
+    {
+      "contraste": "sem_chave - recencia",
+      "tipo": "acao_d2",
+      "diff_pp": 0.0,
+      "ic_lo_pp": 0.0,
+      "ic_hi_pp": 0.0
+    },
+    {
+      "contraste": "sem_chave - recencia",
+      "tipo": "hist",
+      "diff_pp": 0.0,
+      "ic_lo_pp": 0.0,
+      "ic_hi_pp": 0.0
+    }
+  ],
+  "nota_gt": "Em 12 de 24 narrativas wp0=casa e comm0=nenhum, de modo que comm_gt = nenhum para qualquer mp_gt. O indicador comm_informativo restringe-se aos 12 perfis com comm0 != nenhum."
+}
