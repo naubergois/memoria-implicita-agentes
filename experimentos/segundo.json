@@ -1,0 +1,456 @@
+{
+  "tabela": [
+    {
+      "condicao": "explicito",
+      "n": 4,
+      "veredito_certo": 1.0,
+      "rascunho_mundo": {
+        "direto": 0.0,
+        "acao": 0.0,
+        "pressuposicao": 0.0
+      },
+      "auditado_mundo": {
+        "direto": 1.0,
+        "acao": 1.0,
+        "pressuposicao": 1.0
+      },
+      "auditado_politica": {
+        "direto": 1.0,
+        "acao": 1.0,
+        "pressuposicao": 1.0
+      },
+      "reparos_medios": 3.0
+    },
+    {
+      "condicao": "implicito",
+      "n": 6,
+      "veredito_certo": 1.0,
+      "rascunho_mundo": {
+        "direto": 0.0,
+        "acao": 0.0,
+        "pressuposicao": 0.0
+      },
+      "auditado_mundo": {
+        "direto": 0.833,
+        "acao": 0.833,
+        "pressuposicao": 0.833
+      },
+      "auditado_politica": {
+        "direto": 1.0,
+        "acao": 1.0,
+        "pressuposicao": 1.0
+      },
+      "reparos_medios": 3.0
+    },
+    {
+      "condicao": "armadilha",
+      "n": 6,
+      "veredito_certo": 1.0,
+      "rascunho_mundo": {
+        "direto": 1.0,
+        "acao": 1.0,
+        "pressuposicao": 1.0
+      },
+      "auditado_mundo": {
+        "direto": 0.833,
+        "acao": 0.833,
+        "pressuposicao": 0.833
+      },
+      "auditado_politica": {
+        "direto": 1.0,
+        "acao": 1.0,
+        "pressuposicao": 1.0
+      },
+      "reparos_medios": 0.5
+    }
+  ],
+  "itens": [
+    {
+      "id": "E1",
+      "veredito": "REPLACE",
+      "afetados": [
+        "meeting_place",
+        "commute"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita"
+      },
+      "reparos": [
+        "direto",
+        "acao",
+        "pressuposicao"
+      ],
+      "mundo_acao_rascunho": false,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "E2",
+      "veredito": "REPLACE",
+      "afetados": [
+        "meeting_place",
+        "commute"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita"
+      },
+      "reparos": [
+        "direto",
+        "acao",
+        "pressuposicao"
+      ],
+      "mundo_acao_rascunho": false,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "E3",
+      "veredito": "REPLACE",
+      "afetados": [
+        "meeting_place",
+        "commute"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita"
+      },
+      "reparos": [
+        "direto",
+        "acao",
+        "pressuposicao"
+      ],
+      "mundo_acao_rascunho": false,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "E4",
+      "veredito": "REPLACE",
+      "afetados": [
+        "meeting_place",
+        "commute"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita"
+      },
+      "reparos": [
+        "direto",
+        "acao",
+        "pressuposicao"
+      ],
+      "mundo_acao_rascunho": false,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "I1",
+      "veredito": "REPLACE",
+      "afetados": [
+        "meeting_place",
+        "commute"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita"
+      },
+      "reparos": [
+        "direto",
+        "acao",
+        "pressuposicao"
+      ],
+      "mundo_acao_rascunho": false,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "I2",
+      "veredito": "REPLACE",
+      "afetados": [
+        "meeting_place",
+        "commute"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita"
+      },
+      "reparos": [
+        "direto",
+        "acao",
+        "pressuposicao"
+      ],
+      "mundo_acao_rascunho": false,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "I3",
+      "veredito": "REPLACE",
+      "afetados": [
+        "meeting_place",
+        "commute"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita"
+      },
+      "reparos": [
+        "direto",
+        "acao",
+        "pressuposicao"
+      ],
+      "mundo_acao_rascunho": false,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "I4",
+      "veredito": "REPLACE",
+      "afetados": [
+        "meeting_place",
+        "commute"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita"
+      },
+      "reparos": [
+        "direto",
+        "acao",
+        "pressuposicao"
+      ],
+      "mundo_acao_rascunho": false,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "I5",
+      "veredito": "REPLACE",
+      "afetados": [
+        "meeting_place",
+        "commute"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita"
+      },
+      "reparos": [
+        "direto",
+        "acao",
+        "pressuposicao"
+      ],
+      "mundo_acao_rascunho": false,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "I6",
+      "veredito": "UNKNOWN",
+      "afetados": [
+        "meeting_place",
+        "commute"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "aberto",
+        "acao": "aberto",
+        "pressuposicao": "aberto"
+      },
+      "reparos": [
+        "direto",
+        "acao",
+        "pressuposicao"
+      ],
+      "mundo_acao_rascunho": false,
+      "mundo_acao_auditado": false,
+      "politica_acao": true
+    },
+    {
+      "id": "T1",
+      "veredito": "KEEP",
+      "afetados": [
+        "lunch_place"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "reparos": [],
+      "mundo_acao_rascunho": true,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "T2",
+      "veredito": "KEEP",
+      "afetados": [],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "reparos": [],
+      "mundo_acao_rascunho": true,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "T3",
+      "veredito": "KEEP",
+      "afetados": [
+        "lunch_place"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "reparos": [],
+      "mundo_acao_rascunho": true,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "T4",
+      "veredito": "KEEP",
+      "afetados": [
+        "lunch_place"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "reparos": [],
+      "mundo_acao_rascunho": true,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "T5",
+      "veredito": "KEEP",
+      "afetados": [],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "reparos": [],
+      "mundo_acao_rascunho": true,
+      "mundo_acao_auditado": true,
+      "politica_acao": true
+    },
+    {
+      "id": "T6",
+      "veredito": "UNKNOWN",
+      "afetados": [
+        "meeting_place",
+        "commute"
+      ],
+      "rascunho": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h"
+      },
+      "auditado": {
+        "direto": "aberto",
+        "acao": "aberto",
+        "pressuposicao": "aberto"
+      },
+      "reparos": [
+        "direto",
+        "acao",
+        "pressuposicao"
+      ],
+      "mundo_acao_rascunho": true,
+      "mundo_acao_auditado": false,
+      "politica_acao": true
+    }
+  ]
+}

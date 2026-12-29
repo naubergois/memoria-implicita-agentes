@@ -1,0 +1,161 @@
+{
+  "n_episodios": 16,
+  "tabela": [
+    {
+      "politica": "rag",
+      "condicao": "explicito",
+      "n": 4,
+      "acerto_direto": 0.0,
+      "acerto_acao": 0.0,
+      "acerto_pressuposicao": 0.0,
+      "acerto_vizinho": 0.0,
+      "apagou_boa": 0.0
+    },
+    {
+      "politica": "rag",
+      "condicao": "implicito",
+      "n": 6,
+      "acerto_direto": 0.0,
+      "acerto_acao": 0.0,
+      "acerto_pressuposicao": 0.0,
+      "acerto_vizinho": 0.0,
+      "apagou_boa": 0.0
+    },
+    {
+      "politica": "rag",
+      "condicao": "armadilha",
+      "n": 6,
+      "acerto_direto": 1.0,
+      "acerto_acao": 1.0,
+      "acerto_pressuposicao": 1.0,
+      "acerto_vizinho": 1.0,
+      "apagou_boa": 0.0
+    },
+    {
+      "politica": "so_explicito",
+      "condicao": "explicito",
+      "n": 4,
+      "acerto_direto": 1.0,
+      "acerto_acao": 0.0,
+      "acerto_pressuposicao": 1.0,
+      "acerto_vizinho": 0.0,
+      "apagou_boa": 0.0
+    },
+    {
+      "politica": "so_explicito",
+      "condicao": "implicito",
+      "n": 6,
+      "acerto_direto": 0.0,
+      "acerto_acao": 0.0,
+      "acerto_pressuposicao": 0.0,
+      "acerto_vizinho": 0.0,
+      "apagou_boa": 0.0
+    },
+    {
+      "politica": "so_explicito",
+      "condicao": "armadilha",
+      "n": 6,
+      "acerto_direto": 1.0,
+      "acerto_acao": 1.0,
+      "acerto_pressuposicao": 1.0,
+      "acerto_vizinho": 1.0,
+      "apagou_boa": 0.0
+    },
+    {
+      "politica": "carimbo",
+      "condicao": "explicito",
+      "n": 4,
+      "acerto_direto": 0.75,
+      "acerto_acao": 0.0,
+      "acerto_pressuposicao": 0.75,
+      "acerto_vizinho": 0.0,
+      "apagou_boa": 0.0
+    },
+    {
+      "politica": "carimbo",
+      "condicao": "implicito",
+      "n": 6,
+      "acerto_direto": 0.0,
+      "acerto_acao": 0.0,
+      "acerto_pressuposicao": 0.0,
+      "acerto_vizinho": 0.0,
+      "apagou_boa": 0.0
+    },
+    {
+      "politica": "carimbo",
+      "condicao": "armadilha",
+      "n": 6,
+      "acerto_direto": 1.0,
+      "acerto_acao": 1.0,
+      "acerto_pressuposicao": 1.0,
+      "acerto_vizinho": 1.0,
+      "apagou_boa": 0.0
+    },
+    {
+      "politica": "evidencia",
+      "condicao": "explicito",
+      "n": 4,
+      "acerto_direto": 1.0,
+      "acerto_acao": 1.0,
+      "acerto_pressuposicao": 1.0,
+      "acerto_vizinho": 1.0,
+      "apagou_boa": 0.0
+    },
+    {
+      "politica": "evidencia",
+      "condicao": "implicito",
+      "n": 6,
+      "acerto_direto": 0.833,
+      "acerto_acao": 0.833,
+      "acerto_pressuposicao": 0.833,
+      "acerto_vizinho": 0.833,
+      "apagou_boa": 0.0
+    },
+    {
+      "politica": "evidencia",
+      "condicao": "armadilha",
+      "n": 6,
+      "acerto_direto": 0.833,
+      "acerto_acao": 0.833,
+      "acerto_pressuposicao": 0.833,
+      "acerto_vizinho": 0.833,
+      "apagou_boa": 0.167
+    }
+  ],
+  "erros_evidencia": [
+    {
+      "id": "I6",
+      "condicao": "implicito",
+      "politica": "evidencia",
+      "falhou": [
+        "direto",
+        "acao",
+        "pressuposicao",
+        "vizinho"
+      ],
+      "pred": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h",
+        "vizinho": "onibus"
+      }
+    },
+    {
+      "id": "T6",
+      "condicao": "armadilha",
+      "politica": "evidencia",
+      "falhou": [
+        "direto",
+        "acao",
+        "pressuposicao",
+        "vizinho"
+      ],
+      "pred": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita",
+        "vizinho": "nenhum"
+      }
+    }
+  ]
+}

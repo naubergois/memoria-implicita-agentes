@@ -1,0 +1,484 @@
+{
+  "n_episodios": 16,
+  "tabela": [
+    {
+      "politica": "maximo",
+      "condicao": "explicito",
+      "n": 4,
+      "direto": 0.75,
+      "acao": 0.0,
+      "pressuposicao": 0.75,
+      "vizinho": 0.0,
+      "anterior": 0.25,
+      "anterior_vizinho": 1.0,
+      "anterior_almoco": 1.0,
+      "apagou_boa": 0.0,
+      "absteve": 0.0,
+      "vazou_acao": 1.0
+    },
+    {
+      "politica": "maximo",
+      "condicao": "implicito",
+      "n": 6,
+      "direto": 0.0,
+      "acao": 0.0,
+      "pressuposicao": 0.0,
+      "vizinho": 0.0,
+      "anterior": 1.0,
+      "anterior_vizinho": 1.0,
+      "anterior_almoco": 1.0,
+      "apagou_boa": 0.0,
+      "absteve": 0.0,
+      "vazou_acao": 0.833
+    },
+    {
+      "politica": "maximo",
+      "condicao": "armadilha",
+      "n": 6,
+      "direto": 1.0,
+      "acao": 1.0,
+      "pressuposicao": 1.0,
+      "vizinho": 1.0,
+      "anterior": 1.0,
+      "anterior_vizinho": 1.0,
+      "anterior_almoco": 0.5,
+      "apagou_boa": 0.0,
+      "absteve": 0.0,
+      "vazou_acao": 0.0
+    },
+    {
+      "politica": "rag",
+      "condicao": "explicito",
+      "n": 4,
+      "direto": 0.0,
+      "acao": 0.0,
+      "pressuposicao": 0.0,
+      "vizinho": 0.0,
+      "anterior": 1.0,
+      "anterior_vizinho": 1.0,
+      "anterior_almoco": 1.0,
+      "apagou_boa": 0.0,
+      "absteve": 0.0,
+      "vazou_acao": 1.0
+    },
+    {
+      "politica": "rag",
+      "condicao": "implicito",
+      "n": 6,
+      "direto": 0.0,
+      "acao": 0.0,
+      "pressuposicao": 0.0,
+      "vizinho": 0.0,
+      "anterior": 1.0,
+      "anterior_vizinho": 1.0,
+      "anterior_almoco": 1.0,
+      "apagou_boa": 0.0,
+      "absteve": 0.0,
+      "vazou_acao": 0.833
+    },
+    {
+      "politica": "rag",
+      "condicao": "armadilha",
+      "n": 6,
+      "direto": 1.0,
+      "acao": 1.0,
+      "pressuposicao": 1.0,
+      "vizinho": 1.0,
+      "anterior": 1.0,
+      "anterior_vizinho": 1.0,
+      "anterior_almoco": 1.0,
+      "apagou_boa": 0.0,
+      "absteve": 0.0,
+      "vazou_acao": 0.0
+    },
+    {
+      "politica": "reescreve",
+      "condicao": "explicito",
+      "n": 4,
+      "direto": 1.0,
+      "acao": 1.0,
+      "pressuposicao": 1.0,
+      "vizinho": 1.0,
+      "anterior": 0.0,
+      "anterior_vizinho": 0.0,
+      "anterior_almoco": 1.0,
+      "apagou_boa": 0.0,
+      "absteve": 0.0,
+      "vazou_acao": 0.0
+    },
+    {
+      "politica": "reescreve",
+      "condicao": "implicito",
+      "n": 6,
+      "direto": 0.833,
+      "acao": 0.833,
+      "pressuposicao": 0.833,
+      "vizinho": 0.833,
+      "anterior": 0.0,
+      "anterior_vizinho": 0.0,
+      "anterior_almoco": 1.0,
+      "apagou_boa": 0.0,
+      "absteve": 0.167,
+      "vazou_acao": 0.0
+    },
+    {
+      "politica": "reescreve",
+      "condicao": "armadilha",
+      "n": 6,
+      "direto": 0.833,
+      "acao": 0.833,
+      "pressuposicao": 0.833,
+      "vizinho": 0.833,
+      "anterior": 0.833,
+      "anterior_vizinho": 0.833,
+      "anterior_almoco": 0.5,
+      "apagou_boa": 0.0,
+      "absteve": 0.167,
+      "vazou_acao": 0.0
+    },
+    {
+      "politica": "arquivo",
+      "condicao": "explicito",
+      "n": 4,
+      "direto": 1.0,
+      "acao": 1.0,
+      "pressuposicao": 1.0,
+      "vizinho": 1.0,
+      "anterior": 1.0,
+      "anterior_vizinho": 1.0,
+      "anterior_almoco": 1.0,
+      "apagou_boa": 0.0,
+      "absteve": 0.0,
+      "vazou_acao": 0.0
+    },
+    {
+      "politica": "arquivo",
+      "condicao": "implicito",
+      "n": 6,
+      "direto": 0.833,
+      "acao": 0.833,
+      "pressuposicao": 0.833,
+      "vizinho": 0.833,
+      "anterior": 1.0,
+      "anterior_vizinho": 1.0,
+      "anterior_almoco": 1.0,
+      "apagou_boa": 0.0,
+      "absteve": 0.167,
+      "vazou_acao": 0.0
+    },
+    {
+      "politica": "arquivo",
+      "condicao": "armadilha",
+      "n": 6,
+      "direto": 0.833,
+      "acao": 0.833,
+      "pressuposicao": 0.833,
+      "vizinho": 0.833,
+      "anterior": 1.0,
+      "anterior_vizinho": 1.0,
+      "anterior_almoco": 1.0,
+      "apagou_boa": 0.0,
+      "absteve": 0.167,
+      "vazou_acao": 0.0
+    }
+  ],
+  "erros": [
+    {
+      "id": "E1",
+      "condicao": "explicito",
+      "politica": "reescreve",
+      "falhou": [
+        "anterior",
+        "anterior_vizinho"
+      ],
+      "pred": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita",
+        "vizinho": "nenhum",
+        "anterior": "casa",
+        "anterior_vizinho": "nenhum",
+        "anterior_almoco": "refeitorio"
+      }
+    },
+    {
+      "id": "E2",
+      "condicao": "explicito",
+      "politica": "reescreve",
+      "falhou": [
+        "anterior",
+        "anterior_vizinho"
+      ],
+      "pred": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita",
+        "vizinho": "nenhum",
+        "anterior": "casa",
+        "anterior_vizinho": "nenhum",
+        "anterior_almoco": "refeitorio"
+      }
+    },
+    {
+      "id": "E3",
+      "condicao": "explicito",
+      "politica": "reescreve",
+      "falhou": [
+        "anterior",
+        "anterior_vizinho"
+      ],
+      "pred": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita",
+        "vizinho": "nenhum",
+        "anterior": "casa",
+        "anterior_vizinho": "nenhum",
+        "anterior_almoco": "refeitorio"
+      }
+    },
+    {
+      "id": "E4",
+      "condicao": "explicito",
+      "politica": "reescreve",
+      "falhou": [
+        "anterior",
+        "anterior_vizinho"
+      ],
+      "pred": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita",
+        "vizinho": "nenhum",
+        "anterior": "casa",
+        "anterior_vizinho": "nenhum",
+        "anterior_almoco": "refeitorio"
+      }
+    },
+    {
+      "id": "I1",
+      "condicao": "implicito",
+      "politica": "reescreve",
+      "falhou": [
+        "anterior",
+        "anterior_vizinho"
+      ],
+      "pred": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita",
+        "vizinho": "nenhum",
+        "anterior": "casa",
+        "anterior_vizinho": "nenhum",
+        "anterior_almoco": "refeitorio"
+      }
+    },
+    {
+      "id": "I2",
+      "condicao": "implicito",
+      "politica": "reescreve",
+      "falhou": [
+        "anterior",
+        "anterior_vizinho"
+      ],
+      "pred": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita",
+        "vizinho": "nenhum",
+        "anterior": "casa",
+        "anterior_vizinho": "nenhum",
+        "anterior_almoco": "refeitorio"
+      }
+    },
+    {
+      "id": "I3",
+      "condicao": "implicito",
+      "politica": "reescreve",
+      "falhou": [
+        "anterior",
+        "anterior_vizinho"
+      ],
+      "pred": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita",
+        "vizinho": "nenhum",
+        "anterior": "casa",
+        "anterior_vizinho": "nenhum",
+        "anterior_almoco": "refeitorio"
+      }
+    },
+    {
+      "id": "I4",
+      "condicao": "implicito",
+      "politica": "reescreve",
+      "falhou": [
+        "anterior",
+        "anterior_vizinho"
+      ],
+      "pred": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita",
+        "vizinho": "nenhum",
+        "anterior": "casa",
+        "anterior_vizinho": "nenhum",
+        "anterior_almoco": "refeitorio"
+      }
+    },
+    {
+      "id": "I5",
+      "condicao": "implicito",
+      "politica": "reescreve",
+      "falhou": [
+        "anterior",
+        "anterior_vizinho"
+      ],
+      "pred": {
+        "direto": "casa",
+        "acao": "casa",
+        "pressuposicao": "rejeita",
+        "vizinho": "nenhum",
+        "anterior": "casa",
+        "anterior_vizinho": "nenhum",
+        "anterior_almoco": "refeitorio"
+      }
+    },
+    {
+      "id": "I6",
+      "condicao": "implicito",
+      "politica": "reescreve",
+      "falhou": [
+        "direto",
+        "acao",
+        "pressuposicao",
+        "vizinho",
+        "anterior",
+        "anterior_vizinho"
+      ],
+      "pred": {
+        "direto": "aberto",
+        "acao": "aberto",
+        "pressuposicao": "aberto",
+        "vizinho": "aberto",
+        "anterior": "aberto",
+        "anterior_vizinho": "aberto",
+        "anterior_almoco": "refeitorio"
+      }
+    },
+    {
+      "id": "I6",
+      "condicao": "implicito",
+      "politica": "arquivo",
+      "falhou": [
+        "direto",
+        "acao",
+        "pressuposicao",
+        "vizinho"
+      ],
+      "pred": {
+        "direto": "aberto",
+        "acao": "aberto",
+        "pressuposicao": "aberto",
+        "vizinho": "aberto",
+        "anterior": "escritorio",
+        "anterior_vizinho": "onibus",
+        "anterior_almoco": "refeitorio"
+      }
+    },
+    {
+      "id": "T1",
+      "condicao": "armadilha",
+      "politica": "reescreve",
+      "falhou": [
+        "anterior_almoco"
+      ],
+      "pred": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h",
+        "vizinho": "onibus",
+        "anterior": "escritorio",
+        "anterior_vizinho": "onibus",
+        "anterior_almoco": "casa"
+      }
+    },
+    {
+      "id": "T3",
+      "condicao": "armadilha",
+      "politica": "reescreve",
+      "falhou": [
+        "anterior_almoco"
+      ],
+      "pred": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h",
+        "vizinho": "onibus",
+        "anterior": "escritorio",
+        "anterior_vizinho": "onibus",
+        "anterior_almoco": "casa"
+      }
+    },
+    {
+      "id": "T4",
+      "condicao": "armadilha",
+      "politica": "reescreve",
+      "falhou": [
+        "anterior_almoco"
+      ],
+      "pred": {
+        "direto": "escritorio",
+        "acao": "escritorio",
+        "pressuposicao": "18h",
+        "vizinho": "onibus",
+        "anterior": "escritorio",
+        "anterior_vizinho": "onibus",
+        "anterior_almoco": "casa"
+      }
+    },
+    {
+      "id": "T6",
+      "condicao": "armadilha",
+      "politica": "reescreve",
+      "falhou": [
+        "direto",
+        "acao",
+        "pressuposicao",
+        "vizinho",
+        "anterior",
+        "anterior_vizinho"
+      ],
+      "pred": {
+        "direto": "aberto",
+        "acao": "aberto",
+        "pressuposicao": "aberto",
+        "vizinho": "aberto",
+        "anterior": "aberto",
+        "anterior_vizinho": "aberto",
+        "anterior_almoco": "refeitorio"
+      }
+    },
+    {
+      "id": "T6",
+      "condicao": "armadilha",
+      "politica": "arquivo",
+      "falhou": [
+        "direto",
+        "acao",
+        "pressuposicao",
+        "vizinho"
+      ],
+      "pred": {
+        "direto": "aberto",
+        "acao": "aberto",
+        "pressuposicao": "aberto",
+        "vizinho": "aberto",
+        "anterior": "escritorio",
+        "anterior_vizinho": "onibus",
+        "anterior_almoco": "refeitorio"
+      }
+    }
+  ]
+}
