@@ -1,0 +1,4 @@
+extrator,n,acertos,acerto,ic_lo,ic_hi
+llm_qwen3_4b,24,13,0.5417,0.3333,0.75
+regra_deterministica,24,13,0.5417,0.3333,0.75
+oraculo_extracao,24,24,1.0,1.0,1.0

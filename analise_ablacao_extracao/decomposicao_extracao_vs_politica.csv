@@ -1,0 +1,10 @@
+metodo,tipo,acerto_llm,acerto_oraculo,ganho_ao_corrigir_extracao_pp
+recencia,acao_d1,0.5417,1.0,45.83
+recencia,acao_d2,0.7917,1.0,20.83
+recencia,hist,0.375,0.5833,20.83
+sem_chave,acao_d1,0.5417,1.0,45.83
+sem_chave,acao_d2,0.7917,1.0,20.83
+sem_chave,hist,0.375,0.5833,20.83
+com_chave,acao_d1,0.5417,1.0,45.83
+com_chave,acao_d2,0.7917,1.0,20.83
+com_chave,hist,1.0,1.0,0.0
