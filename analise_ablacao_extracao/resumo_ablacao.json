@@ -1,0 +1,102 @@
+{
+  "ok": true,
+  "extratores": [
+    {
+      "extrator": "llm_qwen3_4b",
+      "n": 24,
+      "acertos": 13,
+      "acerto": 0.5417,
+      "ic_lo": 0.3333,
+      "ic_hi": 0.75
+    },
+    {
+      "extrator": "regra_deterministica",
+      "n": 24,
+      "acertos": 13,
+      "acerto": 0.5417,
+      "ic_lo": 0.3333,
+      "ic_hi": 0.75
+    },
+    {
+      "extrator": "oraculo_extracao",
+      "n": 24,
+      "acertos": 24,
+      "acerto": 1.0,
+      "ic_lo": 1.0,
+      "ic_hi": 1.0
+    }
+  ],
+  "cruzamento_llm_regra": {
+    "ambos_certos": 5,
+    "so_llm": 8,
+    "so_regra": 8,
+    "ambos_erram": 3
+  },
+  "n_falhas_llm": 11,
+  "n_subconjuntos_verificados": 2048,
+  "decomposicao": [
+    {
+      "metodo": "recencia",
+      "tipo": "acao_d1",
+      "acerto_llm": 0.5417,
+      "acerto_oraculo": 1.0,
+      "ganho_ao_corrigir_extracao_pp": 45.83
+    },
+    {
+      "metodo": "recencia",
+      "tipo": "acao_d2",
+      "acerto_llm": 0.7917,
+      "acerto_oraculo": 1.0,
+      "ganho_ao_corrigir_extracao_pp": 20.83
+    },
+    {
+      "metodo": "recencia",
+      "tipo": "hist",
+      "acerto_llm": 0.375,
+      "acerto_oraculo": 0.5833,
+      "ganho_ao_corrigir_extracao_pp": 20.83
+    },
+    {
+      "metodo": "sem_chave",
+      "tipo": "acao_d1",
+      "acerto_llm": 0.5417,
+      "acerto_oraculo": 1.0,
+      "ganho_ao_corrigir_extracao_pp": 45.83
+    },
+    {
+      "metodo": "sem_chave",
+      "tipo": "acao_d2",
+      "acerto_llm": 0.7917,
+      "acerto_oraculo": 1.0,
+      "ganho_ao_corrigir_extracao_pp": 20.83
+    },
+    {
+      "metodo": "sem_chave",
+      "tipo": "hist",
+      "acerto_llm": 0.375,
+      "acerto_oraculo": 0.5833,
+      "ganho_ao_corrigir_extracao_pp": 20.83
+    },
+    {
+      "metodo": "com_chave",
+      "tipo": "acao_d1",
+      "acerto_llm": 0.5417,
+      "acerto_oraculo": 1.0,
+      "ganho_ao_corrigir_extracao_pp": 45.83
+    },
+    {
+      "metodo": "com_chave",
+      "tipo": "acao_d2",
+      "acerto_llm": 0.7917,
+      "acerto_oraculo": 1.0,
+      "ganho_ao_corrigir_extracao_pp": 20.83
+    },
+    {
+      "metodo": "com_chave",
+      "tipo": "hist",
+      "acerto_llm": 1.0,
+      "acerto_oraculo": 1.0,
+      "ganho_ao_corrigir_extracao_pp": 0.0
+    }
+  ]
+}
